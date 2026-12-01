@@ -21,12 +21,12 @@
 
 **A first-person murder mystery set in the 1980s Eastern Bloc.**
 
-<img src="../assets/unaccounted-corridor.png" alt="Exposed pipes line a basement corridor, with a silhouetted figure in a distant doorway.">
+<img src="../assets/unaccounted-corridor.png" alt="Pipes and valves line a basement corridor that ends at a dark stairway.">
 
 <p>
-  <img src="../assets/unaccounted-laundry.jpg" width="32%" alt="A tenant in a tracksuit stands beside folded laundry and a washing machine.">
-  <img src="../assets/unaccounted-stairwell.jpg" width="32%" alt="A man stands on a concrete stairway below a dark landing.">
-  <img src="../assets/unaccounted-door-chain.jpg" width="32%" alt="A woman peers through a door held on its chain, with questions on slips of paper below her words.">
+  <img src="../assets/unaccounted-laundry.jpg" width="32%" alt="Sheets hang on lines in the basement laundry, above a washing machine, a drying rack, a table of folded linen and a basket of washing.">
+  <img src="../assets/unaccounted-furnace.jpg" width="32%" alt="Fire glows through the open door of a brick furnace, below a boiler tank and its pressure gauge.">
+  <img src="../assets/unaccounted-workbench.jpg" width="32%" alt="Hammers, spanners, pliers, screwdrivers and a saw hang on a pegboard above a workbench with a blue vice.">
 </p>
 
 Explore an entire apartment building in this whodunit built on classic
