@@ -12,6 +12,12 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-01
+
+### Changed
+
+- The profile page's pictures of *Unaccounted* are stills from the current build: the corridor, the laundry, the furnace and the maintenance workbench, with new alt text. The door on the chain and the stairwell are gone.
+
 ## [1.9.0] - 2026-11-27
 
 ### Added
@@ -99,7 +105,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v1.9.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v1.10.0...HEAD
+[1.10.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.9.0...v1.10.0
 [1.9.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.6.0...v1.7.0
