@@ -51,6 +51,7 @@ Coming to Windows, macOS and Linux. We're developing *Unaccounted* in
 | Characters | [Puldarrb](https://x.com/PulDarRB) |
 | Environments | [Harol Amado Vivanco (Mc Pato)](https://x.com/Mc_Patooo) |
 | Programming and design | [Tobias Svenblad](https://x.com/SevSignalStudio) |
+| Music | [Zelig Sound](https://www.zeligsound.com/) |
 
 </details>
 
