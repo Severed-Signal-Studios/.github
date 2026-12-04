@@ -33,6 +33,7 @@ how to report those privately.
 | `LICENSE` | The license for reusing these files. [License](#license) says what it covers. |
 | `assets/` | The banner, logo and screenshots the profile page uses |
 | `CHANGELOG.md` | Notable changes to this repository, by version. It says what the version number covers. A pull request with a notable change adds the next version. |
+| `CLAUDE.md` | Instructions for Claude Code sessions in this repository |
 | `.github/workflows/tag.yml` | Tags `main` with the changelog's newest version |
 | `.github/workflows/branch-name.yml` | Checks that each branch is named by [Conventional Branch 1.1.0](https://conventionalbranch.org/v1.1.0/), using the types `feat`, `fix`, `chore` and `release` |
 
