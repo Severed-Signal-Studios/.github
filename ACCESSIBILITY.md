@@ -8,7 +8,7 @@ This statement covers [severedsignal.com](https://severedsignal.com) and our
 video games. It says what we aim for and how to tell us when something gets in
 your way.
 
-Last updated 10 December 2026.
+Last updated 11 December 2026.
 
 ## How we work
 
@@ -95,12 +95,13 @@ aren't built yet.
 ### Motion and comfort
 
 - The camera doesn't shake and there's no depth of field. Head Bob and Motion
-  Blur, under Controls, stay off unless you turn them on, and the game never
-  moves the camera for you.
+  Blur, under Controls, stay off unless you turn them on.
+- The first time you open one particular door in the basement, the game walks
+  you up to it and turns your view. A setting to turn that off is on our list.
 - The game has no flashing or strobing lights.
-- Field of View, Mouse Sensitivity and Stick Sensitivity are under Controls,
-  along with settings to invert looking up and down and to make the look keys
-  turn in steps instead of smoothly.
+- Field of View, Mouse Sensitivity, Key Look Speed and Stick Sensitivity are
+  under Controls, along with settings to invert looking up and down and to make
+  the look keys turn in steps instead of smoothly.
 - You can turn off decorative motion, such as smoke, steam and the animations
   in the menus.
 - The [health warnings](https://severedsignal.com/health) list the settings
