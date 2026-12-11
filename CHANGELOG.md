@@ -12,7 +12,14 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
-## [1.12.0] - 2026-12-10
+## [2.0.0] - 2026-12-11
+
+### Changed
+
+- **Breaking:** The accessibility statement no longer says *Unaccounted* never moves the camera for you. It says the game turns your view for you once, the first time you open one particular door in the basement, and that a setting to turn that off is on our list.
+- The accessibility statement names Key Look Speed beside the other look speeds.
+
+## [1.12.0] - 2026-12-11
 
 ### Changed
 
@@ -117,7 +124,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v1.12.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.12.0...v2.0.0
 [1.12.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.11.0...v1.12.0
 [1.11.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.10.0...v1.11.0
 [1.10.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.9.0...v1.10.0
