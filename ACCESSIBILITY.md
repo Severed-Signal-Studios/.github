@@ -8,7 +8,7 @@ This statement covers [severedsignal.com](https://severedsignal.com) and our
 video games. It says what we aim for and how to tell us when something gets in
 your way.
 
-Last updated 19 November 2026.
+Last updated 10 December 2026.
 
 ## How we work
 
@@ -94,8 +94,9 @@ aren't built yet.
 
 ### Motion and comfort
 
-- The camera doesn't bob, shake or sway, there's no motion blur or depth of
-  field, and the game never moves the camera for you.
+- The camera doesn't shake and there's no depth of field. Head Bob and Motion
+  Blur, under Controls, stay off unless you turn them on, and the game never
+  moves the camera for you.
 - The game has no flashing or strobing lights.
 - Field of View, Mouse Sensitivity and Stick Sensitivity are under Controls,
   along with settings to invert looking up and down and to make the look keys
