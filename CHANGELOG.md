@@ -12,6 +12,12 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [1.12.0] - 2026-12-10
+
+### Changed
+
+- The accessibility statement says *Unaccounted* has Head Bob and Motion Blur, under Controls, and that both stay off unless you turn them on.
+
 ## [1.11.0] - 2026-12-03
 
 ### Added
@@ -111,7 +117,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v1.11.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v1.12.0...HEAD
+[1.12.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.11.0...v1.12.0
 [1.11.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.10.0...v1.11.0
 [1.10.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.9.0...v1.10.0
 [1.9.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.8.0...v1.9.0
