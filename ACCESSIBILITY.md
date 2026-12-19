@@ -98,7 +98,8 @@ aren't built yet.
   Blur, under Controls, stay off unless you turn them on.
 - The first time you open one particular door in the basement, the game walks
   you up to it and turns your view. A setting to turn that off is on our list.
-- The game has no flashing or strobing lights.
+- Some lamps flicker as they come on, and the heater and boiler glow unevenly.
+  Turn off Light Flicker, under Accessibility, to keep every light steady.
 - Field of View, Mouse Sensitivity, Key Look Speed and Stick Sensitivity are
   under Controls, along with settings to invert looking up and down and to make
   the look keys turn in steps instead of smoothly.
