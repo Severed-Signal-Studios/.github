@@ -5,9 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        We read every piece of feedback, though we can't promise to act on all of it. By sharing an idea, you agree we may use it in our games without owing you payment or credit.
+        We read every piece of feedback, though we can't act on all of it. We're glad to get ideas, but we may already be working on something similar, and we can't pay for or credit the ideas we receive.
 
-        **Everything you post here is public.** For a quick chat or a question, [Discord](https://discord.gg/nz9bkGb2Fv) may suit you better.
+        **Everything you post here is public.** Our [privacy policy](https://severedsignal.com/privacy) explains how we handle what you post. For a quick chat or a question, [Discord](https://discord.gg/nz9bkGb2Fv) may suit you better.
 
   - type: textarea
     id: feedback

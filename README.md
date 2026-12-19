@@ -20,7 +20,8 @@ how to report those privately.
 ## Other ways to reach us
 
 - Questions, help and conversation: [Discord](https://discord.gg/nz9bkGb2Fv)
-- Anything private: [support@severedsignal.com](mailto:support@severedsignal.com)
+- Bugs, accessibility barriers and feedback: [the issue forms](https://github.com/Severed-Signal-Studios/.github/issues/new/choose)
+- Anything private, or reports without a GitHub account: [support@severedsignal.com](mailto:support@severedsignal.com)
 - More detail: [SUPPORT.md](SUPPORT.md)
 
 ## What's in this repository

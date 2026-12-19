@@ -1,59 +1,146 @@
 # Support
 
-This guide is also on our website, at
-[severedsignal.com/support](https://severedsignal.com/support).
+Last updated 20 December 2026.
 
-## Before you ask
+This page explains how to obtain help with our games and website, how to report
+a bug or an accessibility barrier, how to send feedback, and where our games
+keep the files that help us investigate a problem. We read every message and
+respond as soon as we can, but we cannot promise a response time. We accept
+messages in English or Swedish.
 
-1. Restart the game and check whether the problem happens again.
-2. Make sure you have the latest version.
-3. Search the [existing issues](https://github.com/Severed-Signal-Studios/.github/issues?q=is%3Aissue).
-4. Note the game version, your operating system and the exact text of any
-   error.
+## Scope
 
-## Where to ask
+This page applies to the support that Severed Signal Studios Ab offers for all
+video games it develops or publishes, now or in the future, including demos and
+test builds, on every platform where they are offered, and for
+`severedsignal.com` and its subdomains. It does not cover payments, refunds, or
+accounts with the digital distribution platforms that sell our games (stores),
+which those stores handle under their own terms, as described under [Purchases
+and refunds](#purchases-and-refunds). Nor does it cover games by other
+developers or publishers, or the devices used to play our games.
 
-- **Bugs, accessibility barriers and feedback:** [open an issue](https://github.com/Severed-Signal-Studios/.github/issues/new/choose).
-  If you don't have a GitHub account, report a bug or barrier by email to
-  [support@severedsignal.com](mailto:support@severedsignal.com) or on Discord,
-  and we add it to the issues for you without your personal details. We keep
-  the original message and any attached files only as long as needed to handle
-  the report, then delete them.
-- **Questions, help and conversation:** join our [Discord](https://discord.gg/nz9bkGb2Fv).
-- **Purchases and refunds:** contact the store you bought the game from.
-- **Anything private:** email [support@severedsignal.com](mailto:support@severedsignal.com).
-- **Security problems:** follow the [security policy](SECURITY.md). Don't open
-  an issue.
+## In short
 
-Please don't use an unrelated issue as a support thread. Our
-[code of conduct](CODE_OF_CONDUCT.md) applies in all these spaces.
+- For questions and help, please ask on our
+  [Discord](https://discord.gg/nz9bkGb2Fv).
+- Report bugs and accessibility barriers, and send feedback, through the [forms
+  on
+  GitHub](https://github.com/Severed-Signal-Studios/.github/issues/new/choose).
+  If you do not have a GitHub account, or wish to send something privately,
+  email [support@severedsignal.com](mailto:support@severedsignal.com).
+- For purchases or refunds, contact the store where you obtained the game. Your
+  rights under consumer law apply in addition to the store's refund policy.
+- We read the community forums for our games on Steam and other stores, and
+  replies to our posts on social media, but we do not track reports there.
+- Report security problems privately, as explained on the [security
+  page](https://severedsignal.com/security).
 
-Our [accessibility statement](ACCESSIBILITY.md) says what we aim for and what
-to tell us when you report a barrier.
+## Get help
 
-## Logs and saves
+Ask questions, request help, or discuss our games in #help on our
+[Discord](https://discord.gg/nz9bkGb2Fv). If what you describe there turns out
+to be a bug or a barrier, we will help you report it in one of the ways
+described under [Report a bug](#report-a-bug). For private matters, email
+[support@severedsignal.com](mailto:support@severedsignal.com).
 
-*Unaccounted* stores its files in different folders depending on your system.
+If a game makes you feel unwell, please refer to the [health
+warnings](https://severedsignal.com/health) for options in our games that
+address motion sickness, visual patterns, and extended play sessions.
+
+Our [code of
+conduct](https://github.com/Severed-Signal-Studios/.github/blob/main/CODE_OF_CONDUCT.md)
+applies in all our community spaces.
+
+## Report a bug
+
+Before reporting a problem, please:
+
+- Restart the game and check whether the issue persists.
+- Ensure you have the latest version installed.
+- Check [existing
+  issues](https://github.com/Severed-Signal-Studios/.github/issues?q=is%3Aissue)
+  to see if it has already been reported.
+
+Then report the issue in one of the following ways:
+
+- **GitHub**: Open a [bug
+  report](https://github.com/Severed-Signal-Studios/.github/issues/new?template=1-bug-report.yml).
+  The form requests all necessary information. Issues are public, so other
+  players can add details and follow progress. A free GitHub account is
+  required.
+- **Email**: Write to
+  [support@severedsignal.com](mailto:support@severedsignal.com). No account is
+  needed. Email is not published. It is stored by our email provider, Apple's
+  iCloud Mail, and shared with others only as our [privacy
+  policy](https://severedsignal.com/privacy) describes. Use email for logs and
+  saves you prefer not to share publicly.
+
+If you report a bug by email, we record it in our public issues without your
+name or other personal details, or add it to an existing issue that covers it,
+and send you the issue's link. To report an error on our website, such as a
+broken link or a mistake in the text, please use the [feedback
+form](https://github.com/Severed-Signal-Studios/.github/issues/new?template=3-feedback.yml).
+
+## What to include
+
+- What you did, what you expected, and what happened instead.
+- The shortest steps to reproduce the issue, and whether it occurs every time,
+  sometimes, or only once.
+- If the game crashes or does not start, whether it stopped at once or during
+  play.
+- The game and its version, or, if you do not know the version, where and when
+  you obtained the game.
+- Your operating system, and your graphics card and processor if known.
+- The exact text of any error message, copied rather than retyped, to aid in
+  searching.
+- Screenshots or a short video, if helpful.
+- Your log file, and your save file if the problem occurs at a specific place or
+  moment.
+
+## Feedback and ideas
+
+Share feedback and ideas about our games or website through the [feedback
+form](https://github.com/Severed-Signal-Studios/.github/issues/new?template=3-feedback.yml)
+on GitHub, or by email. You may also discuss them with other players on our
+[Discord](https://discord.gg/nz9bkGb2Fv). We read all feedback, although we
+cannot act on all of it. We welcome ideas, but we may already be working on
+something similar, and we cannot pay for or credit the ideas we receive.
+
+## Accessibility barriers
+
+If something in our games or on our website is difficult or impossible to use,
+please tell us, even if you are unsure whether it counts as a bug. Use the
+[accessibility
+form](https://github.com/Severed-Signal-Studios/.github/issues/new?template=2-accessibility.yml)
+on GitHub, or email
+[support@severedsignal.com](mailto:support@severedsignal.com). Our
+[accessibility statement](https://severedsignal.com/accessibility#report-title)
+explains what to include and what happens next.
+
+Information about a disability, a health condition, or the assistive technology
+you use is optional. Issues on GitHub are public, so please share such
+information only by email. The privacy policy explains how we handle it.
+
+## Logs, saves and settings
+
+Each game keeps its files in its own folders. The folders below belong to
+*Unaccounted*.
 
 ### Windows
 
 Paste a folder path into the File Explorer address bar to open it.
 
-| What | Folder |
-|---|---|
-| Logs | `%APPDATA%\Godot\app_userdata\Unaccounted\logs` |
-| Saves | `%APPDATA%\Unaccounted` |
-| Settings | `%APPDATA%\Godot\app_userdata\Unaccounted` |
+- Logs: `%APPDATA%\Godot\app_userdata\Unaccounted\logs`
+- Saves: `%APPDATA%\Unaccounted`
+- Settings: `%APPDATA%\Godot\app_userdata\Unaccounted`
 
 ### macOS
 
 In Finder, open the Go menu, select Go to Folder, and paste a folder path.
 
-| What | Folder |
-|---|---|
-| Logs | `~/Library/Application Support/Godot/app_userdata/Unaccounted/logs` |
-| Saves | `~/Library/Application Support/Unaccounted` |
-| Settings | `~/Library/Application Support/Godot/app_userdata/Unaccounted` |
+- Logs: `~/Library/Application Support/Godot/app_userdata/Unaccounted/logs`
+- Saves: `~/Library/Application Support/Unaccounted`
+- Settings: `~/Library/Application Support/Godot/app_userdata/Unaccounted`
 
 ### Linux and Steam Deck
 
@@ -61,11 +148,9 @@ On Steam Deck, switch to Desktop Mode first. `.local` is a hidden folder, so
 enable hidden files in your file manager, often with Ctrl+H. If you have set
 `XDG_DATA_HOME`, the folders are there instead of in `~/.local/share`.
 
-| What | Folder |
-|---|---|
-| Logs | `~/.local/share/godot/app_userdata/Unaccounted/logs` |
-| Saves | `~/.local/share/Unaccounted` |
-| Settings | `~/.local/share/godot/app_userdata/Unaccounted` |
+- Logs: `~/.local/share/godot/app_userdata/Unaccounted/logs`
+- Saves: `~/.local/share/Unaccounted`
+- Settings: `~/.local/share/godot/app_userdata/Unaccounted`
 
 ### Proton or Wine
 
@@ -86,7 +171,11 @@ inside the prefix, under `drive_c/users/<user>/AppData/Roaming`.
   most recent logs. If you have started the game since the problem occurred,
   please also send the newest dated log.
 - Each save is a `.save` file, and the matching `.bak` file is the version it
-  replaced.
+  replaced. If a save is damaged, the game keeps it beside the others with
+  `.bad-` and a number added to its name, and a file ending in `.new` is a save
+  the game wrote but has not yet moved into place, which may be the newest copy.
+  If Steam Cloud is on for the game, it synchronizes only the `.save` files, so
+  the other copies exist only on the computer that made them.
 - `settings.cfg` holds your settings and key bindings.
 - Compress save or settings files before attaching them to an issue, as GitHub
   does not accept `.save` or `.cfg` files.
@@ -94,9 +183,9 @@ inside the prefix, under `drive_c/users/<user>/AppData/Roaming`.
 ## Before you share files
 
 - Issues and attachments on GitHub are public. Anyone with the link can access
-  an attachment without signing in. To send a file privately, please email it
-  to [support@severedsignal.com](mailto:support@severedsignal.com). We keep
-  emailed files only as long as needed to handle the issue, then delete them.
+  an attachment without signing in. To send a file privately, please email it to
+  us. We keep emails and attached files until the matter is resolved, and at the
+  latest 24 months after the last message, as the privacy policy describes.
 - Logs may include your username in file paths, which can be part of your real
   name or email address. You can replace it with `USER` before sharing the log.
 - Screenshots and videos may display other windows, notifications, or account
@@ -106,10 +195,47 @@ inside the prefix, under `drive_c/users/<user>/AppData/Roaming`.
 The [privacy policy](https://severedsignal.com/privacy) explains how we handle
 what you send us.
 
-## Writing a useful report
+## Store forums and social media
 
-Describe what you did, what you expected and what happened instead. Copy the
-exact error text into the report so others can search for it, and add
-screenshots or a short video if they help.
+We read the community forums for our games on Steam and other stores, and
+replies to our posts on social media, but we do not track reports there. To make
+sure a report reaches us, please use one of the channels on this page.
 
-We're a small studio and answer as soon as we can.
+## Purchases and refunds
+
+The stores that sell our games handle payments, refunds, and accounts under
+their own terms. We cannot access or modify these, so please contact the store
+where you obtained the game.
+
+Your rights under consumer law apply in addition to a store's refund policy. If
+a game is faulty or does not work as described, you may claim a remedy from the
+store that sold it, and we ask you to tell us as well, so that we can help put
+it right. If you have a complaint about one of our games, please email
+[support@severedsignal.com](mailto:support@severedsignal.com). The [license
+agreement](https://severedsignal.com/eula#law-title) explains how disputes are
+resolved.
+
+## Other inquiries
+
+- Requests about your personal data: email
+  [privacy@severedsignal.com](mailto:privacy@severedsignal.com), as the [privacy
+  policy](https://severedsignal.com/privacy#rights-title) describes.
+- Press: email [press@severedsignal.com](mailto:press@severedsignal.com), or see
+  the [press kit](https://severedsignal.com/press).
+- Conduct in our community spaces: message a moderator on Discord, or email
+  [support@severedsignal.com](mailto:support@severedsignal.com) with a subject
+  starting with "Conduct", as the code of conduct describes.
+- Business inquiries: email
+  [support@severedsignal.com](mailto:support@severedsignal.com).
+
+## Security problems
+
+Please report security problems privately, not in public issues, on community
+platforms, or on social media. The [security
+page](https://severedsignal.com/security) explains the process.
+
+## Changes
+
+This page is reviewed regularly and whenever necessary, and updated when our
+contact options, our reporting process, or the locations of our games' files
+change. The date at the top shows the latest version.
