@@ -12,6 +12,13 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [3.0.0] - 2026-12-20
+
+### Changed
+
+- **Breaking:** The accessibility statement states its practices as aims, not promises: captions, subtitles, flash checks, playtests and fixing every barrier. It no longer lists a plain font, stepped turning, a setting for decorative motion, a repeat-press filter, switch access, a difficulty choice, menus read aloud or scaling menus as available, since they're planned.
+- The accessibility statement is reworded in a more formal register, with a Scope section, an In short summary, a section on our games in general, a list of planned features and the website's known limitation. It explains how we handle information about a disability or health condition in a report, and its date sits at the top.
+
 ## [2.1.1] - 2026-12-19
 
 ### Fixed
@@ -136,7 +143,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.1...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.1...v3.0.0
 [2.1.1]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.0...v2.1.1
 [2.1.0]: https://github.com/Severed-Signal-Studios/.github/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.12.0...v2.0.0
