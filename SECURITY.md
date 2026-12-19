@@ -7,11 +7,12 @@ Thank you for helping keep our players and our studio safe.
 This policy covers:
 
 - Our games, including demos and test builds we distribute
-- [severedsignal.com](https://severedsignal.com)
+- [severedsignal.com](https://severedsignal.com) and its subdomains, and the
+  domain's email settings
 - Severed Signal Studios accounts and repositories on GitHub
 
-If a problem lies in a store, platform, engine or other third-party service and
-not in our work, please report it to that service.
+If a problem lies in a store, platform, engine, email provider or other
+third-party service and not in our work, please report it to that service.
 
 We're a small studio and don't run a bug bounty program, so we can't offer
 payment for reports.
@@ -98,6 +99,7 @@ If you follow this policy in good faith, we consider your research authorized.
 We don't take or support legal action against you for it, and if someone else
 does, we tell them you had our permission. This covers examining your own
 copies of our games, including their files, and testing severedsignal.com
-within the rules above. It doesn't let you share our code or assets, and we
-can't give permission for systems we don't own, such as our web host, game
-stores, community platforms or code hosting services.
+and its subdomains within the rules above. It doesn't let you share our code
+or assets, and we can't give permission for systems we don't own, such as our
+web host, email provider, game stores, community platforms or code hosting
+services.
