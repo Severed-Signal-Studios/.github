@@ -16,8 +16,8 @@ The version number covers what people and the organization's other repositories 
 
 ### Changed
 
-- **Breaking:** The accessibility statement states its practices as aims, not promises: captions, subtitles, flash checks, playtests and fixing every barrier. It no longer lists a plain font, stepped turning, a setting for decorative motion, a repeat-press filter, switch access, a difficulty choice, menus read aloud or scaling menus as available, since they're planned.
-- The accessibility statement is reworded in a more formal register, with a Scope section, an In short summary, a section on our games in general, a list of planned features and the website's known limitation. It explains how we handle information about a disability or health condition in a report, and its date sits at the top.
+- **Breaking:** The accessibility statement states its practices as aims, not promises: captions, subtitles, playtests and fixing every barrier. It no longer lists a plain font, stepped turning, a setting for decorative motion, a repeat-press filter, switch access, a difficulty choice, menus read aloud or scaling menus as available, since they're planned.
+- The accessibility statement is reworded in a more formal register, with a Scope section, an In short summary, a section on our games in general, a list of planned features and the website's known limitation. It explains how we handle information about a disability or health condition in a report, and its date sits at the top. It names IRIS as the tool we check our games and videos with for flashing and seizure-triggering patterns.
 
 ## [2.1.1] - 2026-12-19
 

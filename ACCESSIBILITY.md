@@ -57,11 +57,12 @@ does not certify that any game or page conforms to a standard.
 - We aim to caption every video we publish that contains speech or other
   meaningful sound, and to describe silent clips in text where the platform
   allows.
-- We aim to check our games and videos for flashing and patterns that may
-  trigger seizures before release. No check can guarantee that a game is safe
-  for every person with photosensitive epilepsy, and we never describe a game as
-  safe for it, as our [health warnings](https://severedsignal.com/health)
-  explain.
+- Before release, we check our games and videos for flashing and patterns that
+  may trigger seizures, using [IRIS](https://github.com/electronicarts/IRIS),
+  Electronic Arts' open-source photosensitivity analysis tool. No check can
+  guarantee that a game is safe for every person with photosensitive epilepsy,
+  and we never describe a game as safe for it, as our [health
+  warnings](https://severedsignal.com/health) explain.
 - We aim for our games never to convey information by color alone, to have no
   strict time limits, and to offer their main accessibility settings before play
   begins.
