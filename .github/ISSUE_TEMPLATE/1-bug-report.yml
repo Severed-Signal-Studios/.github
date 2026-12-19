@@ -7,9 +7,9 @@ body:
       value: |
         Thanks for taking the time to report this. Please search the [existing issues](https://github.com/Severed-Signal-Studios/.github/issues?q=is%3Aissue) first, in case someone has already reported it.
 
-        **Everything you post here is public, including attachments.** Don't include personal information. To report a security problem, follow the [security policy](https://github.com/Severed-Signal-Studios/.github/security/policy) instead.
+        **Everything you post here is public, including attachments.** Don't include personal information. Our [privacy policy](https://severedsignal.com/privacy) explains how we handle what you post. To report a security problem, follow the [security policy](https://github.com/Severed-Signal-Studios/.github/security/policy) instead.
 
-        [SUPPORT.md](https://github.com/Severed-Signal-Studios/.github/blob/main/SUPPORT.md#logs-and-saves) shows where to find logs and saves.
+        [SUPPORT.md](https://github.com/Severed-Signal-Studios/.github/blob/main/SUPPORT.md#logs-saves-and-settings) shows where to find logs, saves and settings.
 
   - type: textarea
     id: what-happened

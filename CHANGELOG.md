@@ -12,6 +12,16 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.0.0] - 2026-12-20
+
+### Changed
+
+- **Breaking:** Discord is now for questions and help. `SUPPORT.md`, `CONTRIBUTING.md` and `ACCESSIBILITY.md` no longer take bug reports or barriers on Discord, and we help members report them on GitHub or by email instead.
+- `SUPPORT.md` is a full copy of the website's support page again. It adds a Scope section, feedback and ideas, store forums and social media, consumer rights beside a store's refund policy, other inquiries, crash details and the damaged and pending save copies. Its headings changed, so the bug form and the private contact link point to the new ones.
+- **Breaking:** `SUPPORT.md` and `CONTRIBUTING.md` keep emails and files for the period the privacy policy gives, and no longer say every report is deleted once it's handled.
+- The feedback form and `CONTRIBUTING.md` no longer ask you to agree that we may use an idea without payment or credit. They say we may already be working on something similar and can't pay for or credit ideas.
+- Each issue form links the privacy policy, and the accessibility form says that telling us about a disability or health condition isn't required.
+
 ## [3.0.0] - 2026-12-20
 
 ### Changed
@@ -143,7 +153,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v3.0.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.0.0...HEAD
+[4.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v3.0.0...v4.0.0
 [3.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.1...v3.0.0
 [2.1.1]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.0...v2.1.1
 [2.1.0]: https://github.com/Severed-Signal-Studios/.github/compare/v2.0.0...v2.1.0

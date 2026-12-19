@@ -2,8 +2,8 @@
 
 Thank you for helping us improve our games, our website and our policies. Our
 game and website code is private, and we don't take pull requests from outside
-the studio, so tell us what you found instead. We're a small studio and answer
-as soon as we can.
+the studio, so tell us what you found instead. We read every message and write
+back as quickly as we can.
 
 ## Report something
 
@@ -20,10 +20,12 @@ and pick the form that fits:
 - **Feedback or idea** for everything else
 
 If you don't have a GitHub account, report a bug or barrier by email to
-[support@severedsignal.com](mailto:support@severedsignal.com) or on
-[Discord](https://discord.gg/nz9bkGb2Fv), and we add it to the issues without
-your personal details. We keep the original message and any attached files
-only as long as needed to handle the report, then delete them.
+[support@severedsignal.com](mailto:support@severedsignal.com), and we add it to
+the issues without your personal details. We keep emails and attached files
+until the matter is resolved, and at the latest 24 months after the last
+message, as our [privacy policy](https://severedsignal.com/privacy) describes.
+If you're not sure something is a bug, ask on
+[Discord](https://discord.gg/nz9bkGb2Fv), and we'll help you report it.
 
 Issues and their attachments are public. The
 [support guide](https://github.com/Severed-Signal-Studios/.github/blob/main/SUPPORT.md)
@@ -32,14 +34,14 @@ says what to include and what to check before you attach a file.
 ## Typos and mistakes
 
 If you spot a typo, a broken link or something out of date in our policies,
-issue forms or website, tell us with the feedback form, by email or on Discord.
+issue forms or website, tell us with the feedback form or by email.
 A mistake in a game is a bug, so use the bug report form.
 
 ## Ideas
 
-We read every piece of feedback, though we can't promise to act on all of it.
-By sharing an idea, you agree we may use it in our games without owing you
-payment or credit.
+We read every piece of feedback, though we can't act on all of it. We're glad
+to get ideas, but we may already be working on something similar, and we can't
+pay for or credit the ideas we receive.
 
 ## Other policies
 

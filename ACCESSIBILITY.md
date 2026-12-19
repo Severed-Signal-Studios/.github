@@ -33,8 +33,8 @@ does not certify that any game or page conforms to a standard.
 - The website follows your system's theme and contrast settings and your
   browser's zoom and text size, and every page can be used with a keyboard
   alone.
-- Barriers can be reported on GitHub, by email, or on Discord. Email requires no
-  account, and disclosing a disability is not required.
+- Barriers can be reported on GitHub or by email. Email requires no account, and
+  disclosing a disability is not required.
 - We track each reported barrier in a public list of accessibility issues, but
   we cannot promise a response time.
 
@@ -232,7 +232,8 @@ use, please tell us, even if you are not sure it counts as a bug.
   name the page and your browser.
 - Email [support@severedsignal.com](mailto:support@severedsignal.com). A GitHub
   account is not required.
-- Contact us on [Discord](https://discord.gg/nz9bkGb2Fv).
+- If you are unsure whether something is a barrier, ask on
+  [Discord](https://discord.gg/nz9bkGb2Fv), and we will help you report it.
 
 Please describe where the barrier occurs and what makes it difficult. If you
 wish, you may also describe how much it affects you, how you play, any assistive
@@ -244,10 +245,10 @@ Issues on GitHub are public, and other members of our Discord server can read
 what is posted there, so please do not share medical details or anything else
 you would rather keep private in either place. Email is not published. It is
 stored by our email provider, Apple's iCloud Mail, and shared with others only
-as our privacy policy describes. If you report by email or on Discord, we record
-the barrier in our public issues without your name or personal details, or add
-it to an existing issue that covers it, and send you the issue's link so that
-you can follow it.
+as our privacy policy describes. If you report by email, we record the barrier
+in our public issues without your name or personal details, or add it to an
+existing issue that covers it, and send you the issue's link so that you can
+follow it.
 
 Information about a disability, a health condition, or the assistive technology
 you use is optional. If you share it with us privately, we use it only to
