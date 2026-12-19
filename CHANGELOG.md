@@ -12,6 +12,12 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [2.1.1] - 2026-12-19
+
+### Fixed
+
+- The accessibility statement says some lamps in the game flicker as they come on, and that Light Flicker under Accessibility keeps every light steady, instead of saying the game has no flashing lights.
+
 ## [2.1.0] - 2026-12-19
 
 ### Changed
@@ -130,7 +136,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.1...HEAD
+[2.1.1]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.0...v2.1.1
 [2.1.0]: https://github.com/Severed-Signal-Studios/.github/compare/v2.0.0...v2.1.0
 [2.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.12.0...v2.0.0
 [1.12.0]: https://github.com/Severed-Signal-Studios/.github/compare/v1.11.0...v1.12.0
