@@ -12,6 +12,12 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.1.0] - 2026-12-20
+
+### Added
+
+- `SUPPORT.md` tells players of *Unaccounted* to open their logs with the OPEN LOG FOLDER button on the game's SEND FEEDBACK page, and keeps the folder lists for when the game won't start or a Steam Deck is in Gaming Mode.
+
 ## [4.0.0] - 2026-12-20
 
 ### Changed
@@ -153,7 +159,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.0.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.1.0...HEAD
+[4.1.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.0.0...v4.1.0
 [4.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v3.0.0...v4.0.0
 [3.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.1...v3.0.0
 [2.1.1]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.0...v2.1.1
