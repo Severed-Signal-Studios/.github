@@ -126,6 +126,19 @@ information only by email. The privacy policy explains how we handle it.
 Each game keeps its files in its own folders. The folders below belong to
 *Unaccounted*.
 
+### From the game
+
+The quickest way to your logs is from inside *Unaccounted*.
+
+1. Select SEND FEEDBACK in the bottom right corner of the pause menu or the main
+   menu.
+2. Select OPEN LOG FOLDER. The game's log folder opens in your file manager,
+   with `godot.log` and up to five older dated logs.
+
+On Steam Deck, this works in Desktop Mode only, because Gaming Mode has no file
+manager. If the game won't start, or you're in Gaming Mode, use the folder for
+your system below.
+
 ### Windows
 
 Paste a folder path into the File Explorer address bar to open it.
