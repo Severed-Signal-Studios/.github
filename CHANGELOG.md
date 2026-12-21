@@ -12,6 +12,14 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.4.1] - 2026-12-21
+
+### Fixed
+
+- `SUPPORT.md` says the log folder keeps up to four older logs beside `godot.log`, as the game does.
+- `SECURITY.md` no longer describes the size of the studio.
+- Every "Last updated" date has a colon after the words.
+
 ## [4.4.0] - 2026-12-21
 
 ### Changed
@@ -183,7 +191,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.4.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.4.1...HEAD
+[4.4.1]: https://github.com/Severed-Signal-Studios/.github/compare/v4.4.0...v4.4.1
 [4.4.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.3.0...v4.4.0
 [4.3.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.2.0...v4.3.0
 [4.2.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.1.0...v4.2.0

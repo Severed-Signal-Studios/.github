@@ -1,6 +1,6 @@
 # Accessibility statement
 
-Last updated 21 December 2026.
+Last updated: 21 December 2026.
 
 Severed Signal Studios Ab aims to develop games that people can play regardless
 of disability, language, or device. Accessibility is considered in the design

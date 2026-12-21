@@ -14,8 +14,7 @@ This policy covers:
 If a problem lies in a store, platform, engine, email provider or other
 third-party service and not in our work, please report it to that service.
 
-We're a small studio and don't run a bug bounty program, so we can't offer
-payment for reports.
+We don't run a bug bounty program, so we can't offer payment for reports.
 
 ## Reporting a security problem
 
