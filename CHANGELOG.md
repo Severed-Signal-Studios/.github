@@ -12,6 +12,12 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.3.0] - 2026-12-21
+
+### Changed
+
+- How to report an accessibility barrier, what to include and how we handle health information now sit in `SUPPORT.md`. `ACCESSIBILITY.md` links to the support page and still says what happens after you report.
+
 ## [4.2.0] - 2026-12-21
 
 ### Changed
@@ -170,7 +176,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.2.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.3.0...HEAD
+[4.3.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.2.0...v4.3.0
 [4.2.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.1.0...v4.2.0
 [4.1.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.0.0...v4.1.0
 [4.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v3.0.0...v4.0.0
