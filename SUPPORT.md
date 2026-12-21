@@ -5,8 +5,9 @@ Last updated 21 December 2026.
 This page explains how to obtain help with our games and website, how to report
 a bug or an accessibility barrier, how to send feedback, and where our games
 keep the files that help us investigate a problem. We read every message and
-respond as soon as we can, but we cannot promise a response time. We accept
-messages in English or Swedish.
+respond as soon as we can, but we cannot promise a response time. Requests about
+your personal data are answered within the period the privacy policy sets. We
+accept messages in English or Swedish.
 
 ## Scope
 
@@ -202,7 +203,8 @@ inside the prefix, under `drive_c/users/<user>/AppData/Roaming`.
 - Issues and attachments on GitHub are public. Anyone with the link can access
   an attachment without signing in. To send a file privately, please email it to
   us. We keep emails and attached files until the matter is resolved, and at the
-  latest 24 months after the last message, as the privacy policy describes.
+  latest 24 months after the last message, unless they are needed to establish,
+  exercise, or defend legal claims, as the privacy policy describes.
 - Logs may include your username in file paths, which can be part of your real
   name or email address. You can replace it with `USER` before sharing the log.
 - Screenshots and videos may display other windows, notifications, or account

@@ -19,6 +19,10 @@ The version number covers what people and the organization's other repositories 
 - `SUPPORT.md` offers email for questions as well as Discord, for people who do not use Discord.
 - `SUPPORT.md` calls the services that sell our games digital distribution platforms, not stores.
 
+### Fixed
+
+- `SUPPORT.md` says requests about your personal data are answered within the period the privacy policy sets, and that emails may be kept past 24 months when they are needed for legal claims, as the privacy policy says.
+
 ## [4.1.0] - 2026-12-20
 
 ### Added
