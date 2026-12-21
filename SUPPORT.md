@@ -160,7 +160,7 @@ The quickest way to your logs is from inside *Unaccounted*.
 1. Select SEND FEEDBACK in the bottom right corner of the pause menu or the main
    menu.
 2. Select OPEN LOG FOLDER. The game's log folder opens in your file manager,
-   with `godot.log` and up to five older dated logs.
+   with `godot.log` and up to four older dated logs.
 
 On Steam Deck, this works in Desktop Mode only, because Gaming Mode has no file
 manager. If the game won't start, or you're in Gaming Mode, use the folder for
