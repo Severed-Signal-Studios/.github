@@ -12,6 +12,12 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.4.0] - 2026-12-21
+
+### Changed
+
+- `ACCESSIBILITY.md` is reworded, and its Our games section describes each feature in general terms instead of by the game's setting names, so it holds for every game we make.
+
 ## [4.3.0] - 2026-12-21
 
 ### Changed
@@ -176,7 +182,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.3.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.4.0...HEAD
+[4.4.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.3.0...v4.4.0
 [4.3.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.2.0...v4.3.0
 [4.2.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.1.0...v4.2.0
 [4.1.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.0.0...v4.1.0
