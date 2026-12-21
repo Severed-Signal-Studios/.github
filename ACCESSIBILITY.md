@@ -97,14 +97,14 @@ game is named.
 ### Controls
 
 - Every action in play can be remapped, with two keyboard or mouse bindings and
-  one controller binding each. On a keyboard, Escape always pauses. In
+  one controller binding each. On a keyboard, <kbd>Escape</kbd> always pauses. In
   *Unaccounted*, looking stays on a controller's right stick, and menu
   navigation and the clicks of the mouse-only control scheme cannot yet be
   remapped.
 - Keys are bound by their position on the keyboard, not by their letter, so the
   movement keys are in the same place on any layout. Prompts name each key as
   your own keyboard labels it. On a French keyboard, for example, the key that
-  moves forward is labeled Z, and the prompt shows Z.
+  moves forward is labeled <kbd>Z</kbd>, and the prompt shows <kbd>Z</kbd>.
 - Crouching, sprinting, and outlining every object you can use at once can each
   be set to hold or toggle.
 - Our games can be played with a keyboard and mouse, a keyboard alone, a mouse

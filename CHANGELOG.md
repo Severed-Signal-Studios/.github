@@ -17,6 +17,7 @@ The version number covers what people and the organization's other repositories 
 ### Changed
 
 - `ACCESSIBILITY.md` is reworded, and its Our games section describes each feature in general terms instead of by the game's setting names, so it holds for every game we make.
+- `ACCESSIBILITY.md` and `SUPPORT.md` mark the keys they name, such as Escape, as `<kbd>`, which GitHub draws as keycaps.
 
 ## [4.3.0] - 2026-12-21
 
