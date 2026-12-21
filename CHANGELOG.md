@@ -18,6 +18,7 @@ The version number covers what people and the organization's other repositories 
 
 - `SUPPORT.md` says the log folder keeps up to four older logs beside `godot.log`, as the game does.
 - `SECURITY.md` no longer describes the size of the studio.
+- Every "Last updated" date has a colon after the words.
 
 ## [4.4.0] - 2026-12-21
 

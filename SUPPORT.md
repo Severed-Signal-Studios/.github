@@ -1,6 +1,6 @@
 # Support
 
-Last updated 21 December 2026.
+Last updated: 21 December 2026.
 
 This page explains how to obtain help with our games and website, how to report
 a bug or an accessibility barrier, how to send feedback, and where our games
