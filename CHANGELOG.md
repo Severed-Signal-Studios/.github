@@ -12,6 +12,13 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.2.0] - 2026-12-21
+
+### Changed
+
+- `SUPPORT.md` offers email for questions as well as Discord, for people who do not use Discord.
+- `SUPPORT.md` calls the services that sell our games digital distribution platforms, not stores.
+
 ## [4.1.0] - 2026-12-20
 
 ### Added
@@ -159,7 +166,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.1.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.2.0...HEAD
+[4.2.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.1.0...v4.2.0
 [4.1.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.0.0...v4.1.0
 [4.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v3.0.0...v4.0.0
 [3.0.0]: https://github.com/Severed-Signal-Studios/.github/compare/v2.1.1...v3.0.0

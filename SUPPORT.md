@@ -1,6 +1,6 @@
 # Support
 
-Last updated 20 December 2026.
+Last updated 21 December 2026.
 
 This page explains how to obtain help with our games and website, how to report
 a bug or an accessibility barrier, how to send feedback, and where our games
@@ -14,24 +14,27 @@ This page applies to the support that Severed Signal Studios Ab offers for all
 video games it develops or publishes, now or in the future, including demos and
 test builds, on every platform where they are offered, and for
 `severedsignal.com` and its subdomains. It does not cover payments, refunds, or
-accounts with the digital distribution platforms that sell our games (stores),
-which those stores handle under their own terms, as described under [Purchases
-and refunds](#purchases-and-refunds). Nor does it cover games by other
-developers or publishers, or the devices used to play our games.
+accounts with the digital distribution platforms that sell our games, which
+those platforms handle under their own terms, as described under [Purchases and
+refunds](#purchases-and-refunds). Nor does it cover games by other developers or
+publishers, or the devices used to play our games.
 
 ## In short
 
 - For questions and help, please ask on our
-  [Discord](https://discord.gg/nz9bkGb2Fv).
+  [Discord](https://discord.gg/nz9bkGb2Fv). If you do not use Discord, email
+  [support@severedsignal.com](mailto:support@severedsignal.com).
 - Report bugs and accessibility barriers, and send feedback, through the [forms
   on
   GitHub](https://github.com/Severed-Signal-Studios/.github/issues/new/choose).
   If you do not have a GitHub account, or wish to send something privately,
   email [support@severedsignal.com](mailto:support@severedsignal.com).
-- For purchases or refunds, contact the store where you obtained the game. Your
-  rights under consumer law apply in addition to the store's refund policy.
-- We read the community forums for our games on Steam and other stores, and
-  replies to our posts on social media, but we do not track reports there.
+- For purchases or refunds, contact the digital distribution platform from which
+  you obtained the game. Your rights under consumer law apply in addition to the
+  platform's refund policy.
+- We read the community forums for our games on Steam and other distribution
+  platforms, and replies to our posts on social media, but we do not track
+  reports there.
 - Report security problems privately, as explained on the [security
   page](https://severedsignal.com/security).
 
@@ -40,7 +43,8 @@ developers or publishers, or the devices used to play our games.
 Ask questions, request help, or discuss our games in #help on our
 [Discord](https://discord.gg/nz9bkGb2Fv). If what you describe there turns out
 to be a bug or a barrier, we will help you report it in one of the ways
-described under [Report a bug](#report-a-bug). For private matters, email
+described under [Report a bug](#report-a-bug). If you do not use Discord, or
+your question is private, email
 [support@severedsignal.com](mailto:support@severedsignal.com).
 
 If a game makes you feel unwell, please refer to the [health
@@ -208,22 +212,23 @@ inside the prefix, under `drive_c/users/<user>/AppData/Roaming`.
 The [privacy policy](https://severedsignal.com/privacy) explains how we handle
 what you send us.
 
-## Store forums and social media
+## Community forums and social media
 
-We read the community forums for our games on Steam and other stores, and
-replies to our posts on social media, but we do not track reports there. To make
-sure a report reaches us, please use one of the channels on this page.
+We read the community forums for our games on Steam and other distribution
+platforms, and replies to our posts on social media, but we do not track reports
+there. To make sure a report reaches us, please use one of the channels on this
+page.
 
 ## Purchases and refunds
 
-The stores that sell our games handle payments, refunds, and accounts under
-their own terms. We cannot access or modify these, so please contact the store
-where you obtained the game.
+The digital distribution platforms that sell our games handle payments, refunds,
+and accounts under their own terms. We cannot access or modify these, so please
+contact the platform from which you obtained the game.
 
-Your rights under consumer law apply in addition to a store's refund policy. If
-a game is faulty or does not work as described, you may claim a remedy from the
-store that sold it, and we ask you to tell us as well, so that we can help put
-it right. If you have a complaint about one of our games, please email
+Your rights under consumer law apply in addition to a platform's refund policy.
+If a game is faulty or does not work as described, you may claim a remedy from
+the platform that sold it, and we ask you to tell us as well, so that we can
+help put it right. If you have a complaint about one of our games, please email
 [support@severedsignal.com](mailto:support@severedsignal.com). The [license
 agreement](https://severedsignal.com/eula#law-title) explains how disputes are
 resolved.
