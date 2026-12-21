@@ -113,18 +113,40 @@ something similar, and we cannot pay for or credit the ideas we receive.
 
 ## Accessibility barriers
 
-If something in our games or on our website is difficult or impossible to use,
-please tell us, even if you are unsure whether it counts as a bug. Use the
-[accessibility
-form](https://github.com/Severed-Signal-Studios/.github/issues/new?template=2-accessibility.yml)
-on GitHub, or email
-[support@severedsignal.com](mailto:support@severedsignal.com). Our
-[accessibility statement](https://severedsignal.com/accessibility#report-title)
-explains what to include and what happens next.
+If something makes one of our games or our website difficult or impossible to
+use, please tell us, even if you are not sure it counts as a bug.
+
+- Fill in the [accessibility
+  form](https://github.com/Severed-Signal-Studios/.github/issues/new?template=2-accessibility.yml)
+  on GitHub. For a game, name the game and its version. For a website barrier,
+  name the page and your browser.
+- Email [support@severedsignal.com](mailto:support@severedsignal.com). A GitHub
+  account is not required.
+- If you are unsure whether something is a barrier, ask on
+  [Discord](https://discord.gg/nz9bkGb2Fv), and we will help you report it.
+
+Please describe where the barrier occurs and what makes it difficult. If you
+wish, you may also describe how much it affects you, how you play, any assistive
+technology you use, which settings you have changed, and what would help.
+Screenshots and recordings are not required.
+
+Issues on GitHub are public, and other members of our Discord server can read
+what is posted there, so please do not share medical details or anything else
+you would rather keep private in either place. If you report by email, we record
+the barrier in our public issues without your name or personal details, or add
+it to an existing issue that covers it, and send you the issue's link so that
+you can follow it.
 
 Information about a disability, a health condition, or the assistive technology
-you use is optional. Issues on GitHub are public, so please share such
-information only by email. The privacy policy explains how we handle it.
+you use is optional. If you share it with us privately, we use it only to
+understand and resolve the barrier, on the basis of your explicit consent, which
+we ask you to confirm in writing when we reply and which you may withdraw at any
+time. Our [privacy policy](https://severedsignal.com/privacy#contact-title)
+explains how we handle and keep this information.
+
+Our [accessibility
+statement](https://severedsignal.com/accessibility#next-title) explains how we
+prioritize and track the barriers you report.
 
 ## Logs, saves and settings
 

@@ -10,8 +10,8 @@ It is also where players report bugs in our games and send feedback.
 2. [Open a new issue](https://github.com/Severed-Signal-Studios/.github/issues/new/choose)
    and pick the form that fits.
 
-The [accessibility statement](ACCESSIBILITY.md) says what we aim for and how to
-report a barrier.
+The [accessibility statement](ACCESSIBILITY.md) says what we aim for, and
+[SUPPORT.md](SUPPORT.md#accessibility-barriers) says how to report a barrier.
 
 Issues and their attachments are public. Don't post personal information, and
 don't report security problems here. The [security policy](SECURITY.md) explains

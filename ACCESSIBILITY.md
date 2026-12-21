@@ -1,6 +1,6 @@
 # Accessibility
 
-Last updated 20 December 2026.
+Last updated 21 December 2026.
 
 Severed Signal Studios Ab aims to make games that people can play regardless of
 disability, language, or the devices they use. Accessibility is considered in
@@ -33,8 +33,9 @@ does not certify that any game or page conforms to a standard.
 - The website follows your system's theme and contrast settings and your
   browser's zoom and text size, and every page can be used with a keyboard
   alone.
-- Barriers can be reported on GitHub or by email. Email requires no account, and
-  disclosing a disability is not required.
+- Barriers can be reported on GitHub or by email, as our [support
+  page](https://severedsignal.com/support#accessibility-title) explains. Email
+  requires no account, and disclosing a disability is not required.
 - We track each reported barrier in a public list of accessibility issues, but
   we cannot promise a response time.
 
@@ -224,38 +225,10 @@ moving copy of each clip out of sight.
 ## Report a barrier
 
 If something makes one of our games or our website difficult or impossible to
-use, please tell us, even if you are not sure it counts as a bug.
-
-- Fill in the [accessibility
-  form](https://github.com/Severed-Signal-Studios/.github/issues/new?template=2-accessibility.yml)
-  on GitHub. For a game, name the game and its version. For a website barrier,
-  name the page and your browser.
-- Email [support@severedsignal.com](mailto:support@severedsignal.com). A GitHub
-  account is not required.
-- If you are unsure whether something is a barrier, ask on
-  [Discord](https://discord.gg/nz9bkGb2Fv), and we will help you report it.
-
-Please describe where the barrier occurs and what makes it difficult. If you
-wish, you may also describe how much it affects you, how you play, any assistive
-technology you use, which settings you have changed, and what would help.
-Screenshots and recordings are not required. You may write in English or
-Swedish.
-
-Issues on GitHub are public, and other members of our Discord server can read
-what is posted there, so please do not share medical details or anything else
-you would rather keep private in either place. Email is not published. It is
-stored by our email provider, Apple's iCloud Mail, and shared with others only
-as our privacy policy describes. If you report by email, we record the barrier
-in our public issues without your name or personal details, or add it to an
-existing issue that covers it, and send you the issue's link so that you can
-follow it.
-
-Information about a disability, a health condition, or the assistive technology
-you use is optional. If you share it with us privately, we use it only to
-understand and resolve the barrier, on the basis of your explicit consent, which
-we ask you to confirm in writing when we reply and which you may withdraw at any
-time. Our [privacy policy](https://severedsignal.com/privacy#contact-title)
-explains how we handle and keep this information.
+use, please tell us, even if you are not sure it counts as a bug. Our [support
+page](https://severedsignal.com/support#accessibility-title) explains how to
+report a barrier, what to include, and how we handle information about your
+health.
 
 ## What happens next
 
@@ -277,4 +250,5 @@ public. When a fix is released, we say so in the issue and invite you to try it.
 This page is reviewed regularly and whenever necessary, and updated when we
 change what it describes or learn that a platform it relies on has changed. The
 date at the top shows the latest version. To suggest a change, use any of the
-channels under [Report a barrier](#report-a-barrier).
+channels for accessibility barriers on our [support
+page](https://severedsignal.com/support#accessibility-title).
