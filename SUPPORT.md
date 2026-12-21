@@ -185,7 +185,7 @@ In Finder, open the Go menu, select Go to Folder, and paste a folder path.
 ### Linux and Steam Deck
 
 On Steam Deck, switch to Desktop Mode first. `.local` is a hidden folder, so
-enable hidden files in your file manager, often with Ctrl+H. If you have set
+enable hidden files in your file manager, often with <kbd>Ctrl</kbd>+<kbd>H</kbd>. If you have set
 `XDG_DATA_HOME`, the folders are there instead of in `~/.local/share`.
 
 - Logs: `~/.local/share/godot/app_userdata/Unaccounted/logs`
