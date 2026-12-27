@@ -12,6 +12,12 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.5.1] - 2026-12-27
+
+### Fixed
+
+- `SUPPORT.md`'s steps to the logs of *Unaccounted* name the game's BUGS AND FEEDBACK link, which replaces SEND FEEDBACK.
+
 ## [4.5.0] - 2026-12-27
 
 ### Added
@@ -197,7 +203,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.1...HEAD
+[4.5.1]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.0...v4.5.1
 [4.5.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.4.1...v4.5.0
 [4.4.1]: https://github.com/Severed-Signal-Studios/.github/compare/v4.4.0...v4.4.1
 [4.4.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.3.0...v4.4.0
