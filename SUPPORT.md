@@ -1,6 +1,6 @@
 # Support
 
-Last updated: 21 December 2026.
+Last updated: 27 December 2026.
 
 This page explains how to obtain help with our games and website, how to report
 a bug or an accessibility barrier, how to send feedback, and where our games
@@ -269,6 +269,19 @@ resolved.
   starting with "Conduct", as the code of conduct describes.
 - Business inquiries: email
   [support@severedsignal.com](mailto:support@severedsignal.com).
+
+## Contact
+
+Severed Signal Studios Ab develops and publishes our games and runs
+`severedsignal.com`. The fastest ways to reach us are email and Discord.
+
+- Company: Severed Signal Studios Ab
+- Address: on our [support page](https://severedsignal.com/support#contact-title)
+- Domicile: Finström, Åland, Finland
+- Business ID: 3668560-3, Finnish Trade Register
+- VAT: registered in Finland
+- Email: [support@severedsignal.com](mailto:support@severedsignal.com)
+- Discord: [our server](https://discord.gg/nz9bkGb2Fv)
 
 ## Security problems
 
