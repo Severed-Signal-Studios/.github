@@ -12,6 +12,12 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.5.0] - 2026-12-27
+
+### Added
+
+- `SUPPORT.md` has a Contact section with the company's details, and links to the website for its address.
+
 ## [4.4.1] - 2026-12-21
 
 ### Fixed
@@ -191,7 +197,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.4.1...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.0...HEAD
+[4.5.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.4.1...v4.5.0
 [4.4.1]: https://github.com/Severed-Signal-Studios/.github/compare/v4.4.0...v4.4.1
 [4.4.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.3.0...v4.4.0
 [4.3.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.2.0...v4.3.0
