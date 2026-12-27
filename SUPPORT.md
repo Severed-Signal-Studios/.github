@@ -157,8 +157,8 @@ Each game keeps its files in its own folders. The folders below belong to
 
 The quickest way to your logs is from inside *Unaccounted*.
 
-1. Select SEND FEEDBACK in the bottom right corner of the pause menu or the main
-   menu.
+1. Select BUGS AND FEEDBACK in the bottom right corner of the pause menu or the
+   main menu.
 2. Select OPEN LOG FOLDER. The game's log folder opens in your file manager,
    with `godot.log` and up to four older dated logs.
 
