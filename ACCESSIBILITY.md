@@ -1,6 +1,6 @@
 # Accessibility statement
 
-Last updated: 21 December 2026.
+Last updated: 29 December 2026.
 
 Severed Signal Studios Ab aims to develop games that people can play regardless
 of disability, language, or device. Accessibility is considered in the design
@@ -29,9 +29,10 @@ a specific standard.
 - We assess our games against the [Game Accessibility
   Guidelines](https://gameaccessibilityguidelines.com/) and WCAG 2.2, and aim
   for WCAG 2.2 Level AA on the website. No formal conformance claim is made.
-- Our games offer remappable controls, adjustable text size and contrast, sound
-  captions, and options to turn off flickering lights, head bob, and motion
-  blur. Features that are not yet available are listed separately as planned.
+- Our games offer remappable controls, adjustable text size and contrast, a
+  choice of fonts, sound captions, and options to turn off flickering lights,
+  head bob, and motion blur. Features that are not yet available are listed
+  separately as planned.
 - The website adapts to your system's theme and contrast settings and to your
   browser's zoom and text size. Every page can be used with a keyboard alone.
 - Accessibility barriers may be reported through GitHub or by email, as our
@@ -126,6 +127,8 @@ game is named.
 
 - Text can be enlarged in steps. Long pages and lists scroll rather than run off
   the screen.
+- The font can be changed. One choice is designed to make similar letters easier
+  to tell apart, and another is designed for readers with dyslexia.
 - Gamma and contrast settings adjust the whole screen, including the menus.
 - A high-contrast mode, which a key can also switch during play, grays out the
   scene. Objects you can use, such as doors, keep their colors, and gain an
@@ -195,7 +198,6 @@ The following features are planned but not yet available. Planned features may
 change or be removed before release. They are listed so that you can tell us
 which matter most to you.
 
-- a plain, easy-to-read font for the menus
 - menu boxes and art that grow with the text size
 - a setting that turns the view in fixed steps
 - a setting that stops decorative motion in play, such as smoke, steam, and
