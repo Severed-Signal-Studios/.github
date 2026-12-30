@@ -1,6 +1,6 @@
 # Accessibility statement
 
-Last updated: 29 December 2026.
+Last updated: 30 December 2026.
 
 Severed Signal Studios Ab aims to develop games that people can play regardless
 of disability, language, or device. Accessibility is considered in the design
@@ -56,6 +56,10 @@ a specific standard.
   list of accessibility issues.
 - We aim to include disabled players in our playtests, and we welcome reports of
   barriers in any test build.
+- When we write and review captions and audio descriptions for our games and
+  videos, we use the [Captioning Key](https://dcmp.org/learn/captioningkey) and
+  [Description Key](https://dcmp.org/learn/descriptionkey) from the Described
+  and Captioned Media Program (DCMP).
 - When a game has spoken lines, we aim to subtitle every one and show who is
   speaking.
 - We aim to caption every video we publish that contains speech or other
