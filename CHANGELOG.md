@@ -12,6 +12,12 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.6.0] - 2026-12-30
+
+### Added
+
+- The accessibility statement links to the two DCMP guides we use for captions and audio descriptions in our games and videos.
+
 ## [4.5.2] - 2026-12-29
 
 ### Fixed
@@ -209,7 +215,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.2...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.6.0...HEAD
+[4.6.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.2...v4.6.0
 [4.5.2]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.1...v4.5.2
 [4.5.1]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.0...v4.5.1
 [4.5.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.4.1...v4.5.0
