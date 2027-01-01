@@ -40,8 +40,8 @@ another.
 Coming to Windows, macOS and Linux. We're developing *Unaccounted* in
 [Godot](https://godotengine.org/).
 
-[![Wishlist on Steam](https://img.shields.io/badge/Wishlist_on_Steam-1b2838?style=for-the-badge&logo=steam&logoColor=white)](https://store.steampowered.com/app/747010/Unaccounted/)
-[![View on itch.io](https://img.shields.io/badge/View_on_itch.io-fa5c5c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://severedsignalstudios.itch.io/unaccounted)
+[![Wishlist on Steam](https://img.shields.io/badge/Wishlist_on_Steam-1b2838?style=for-the-badge)](https://store.steampowered.com/app/747010/Unaccounted/)
+[![View on itch.io](https://img.shields.io/badge/View_on_itch.io-fa5c5c?style=for-the-badge)](https://severedsignalstudios.itch.io/unaccounted)
 
 <details>
 <summary><b>Credits</b></summary>
