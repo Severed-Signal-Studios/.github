@@ -12,6 +12,12 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.8.0] - 2027-01-01
+
+### Added
+
+- The accessibility statement says that our games show a seizure warning as they start, before the main menu.
+
 ## [4.7.0] - 2027-01-01
 
 ### Added
@@ -231,7 +237,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.7.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.8.0...HEAD
+[4.8.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.7.0...v4.8.0
 [4.7.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.6.0...v4.7.0
 [4.6.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.2...v4.6.0
 [4.5.2]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.1...v4.5.2

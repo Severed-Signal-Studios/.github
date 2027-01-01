@@ -1,6 +1,6 @@
 # Accessibility statement
 
-Last updated: 30 December 2026.
+Last updated: 1 January 2027.
 
 Severed Signal Studios Ab aims to develop games that people can play regardless
 of disability, language, or device. Accessibility is considered in the design
@@ -92,6 +92,10 @@ game is named.
 
 ### Before play
 
+- As a game starts, before the main menu, it shows a seizure warning that names
+  the setting for keeping every light steady. You can skip the opening, but the
+  first time a game starts on a device, the warning stays for at least five
+  seconds.
 - The first time a game starts on a device, it offers its main accessibility
   settings before the main menu, such as text size, sound captions, the control
   scheme, high contrast, and flickering light. The description of the flickering
