@@ -40,8 +40,8 @@ A mistake in a game is a bug, so use the bug report form.
 ## Ideas
 
 We read every piece of feedback, though we can't act on all of it. We're glad
-to get ideas, but we may already be working on something similar, and we can't
-pay for or credit the ideas we receive.
+to get ideas and may use them, but we may already be working on something
+similar, and we can't pay for or credit the ideas we receive.
 
 ## Other policies
 

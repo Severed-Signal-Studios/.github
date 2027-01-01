@@ -43,12 +43,12 @@ repositories.
 ## License
 
 The policies, issue forms and other text in this repository are © 2026 Severed
-Signal Studios and licensed under the [MIT License](LICENSE). You may copy and
+Signal Studios Ab and licensed under the [MIT License](LICENSE). You may copy and
 adapt them, for example as a starting point for your own code of conduct, if
 you keep the copyright notice and the license text with your copy.
 
 The images in `assets/`, the studio banner and logo and the *Unaccounted* screenshots, are
-© 2026 Severed Signal Studios, all rights reserved. The MIT License doesn't
+© 2026 Severed Signal Studios Ab, all rights reserved. The MIT License doesn't
 cover them, so ask us before you use them. The license also gives no right to
 use the names or logos of the studio and its games, or to suggest that we
 endorse your work.

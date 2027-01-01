@@ -12,6 +12,22 @@ The version number covers what people and the organization's other repositories 
 
 ## [Unreleased]
 
+## [4.7.0] - 2027-01-01
+
+### Added
+
+- `SUPPORT.md` says where to write if you think one of our games portrays you or uses your work without permission, or if somebody's comment in our spaces harms your reputation.
+
+### Changed
+
+- `SUPPORT.md`, `CONTRIBUTING.md` and the feedback form say that we may use the ideas people send us.
+- `SUPPORT.md` says that our VAT number within Finland is the business ID.
+- The store badges on the profile page show their words alone. Valve allows the Steam logo only as its own artwork and with its trademark line.
+
+### Fixed
+
+- The copyright lines in `LICENSE` and `README.md` give the company's full name, Severed Signal Studios Ab.
+
 ## [4.6.0] - 2026-12-30
 
 ### Added
@@ -215,7 +231,8 @@ The version number covers what people and the organization's other repositories 
 - Blank issues are turned off. The new issue page links to Discord and to private contact by email.
 - GitHub uses `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md`, `ACCESSIBILITY.md` and `CONTRIBUTING.md` as the defaults for the organization's other repositories.
 
-[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.6.0...HEAD
+[Unreleased]: https://github.com/Severed-Signal-Studios/.github/compare/v4.7.0...HEAD
+[4.7.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.6.0...v4.7.0
 [4.6.0]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.2...v4.6.0
 [4.5.2]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.1...v4.5.2
 [4.5.1]: https://github.com/Severed-Signal-Studios/.github/compare/v4.5.0...v4.5.1

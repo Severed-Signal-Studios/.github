@@ -1,6 +1,6 @@
 # Support
 
-Last updated: 27 December 2026.
+Last updated: 1 January 2027.
 
 This page explains how to obtain help with our games and website, how to report
 a bug or an accessibility barrier, how to send feedback, and where our games
@@ -108,8 +108,9 @@ Share feedback and ideas about our games or website through the [feedback
 form](https://github.com/Severed-Signal-Studios/.github/issues/new?template=3-feedback.yml)
 on GitHub, or by email. You may also discuss them with other players on our
 [Discord](https://discord.gg/nz9bkGb2Fv). We read all feedback, although we
-cannot act on all of it. We welcome ideas, but we may already be working on
-something similar, and we cannot pay for or credit the ideas we receive.
+cannot act on all of it. We welcome ideas and may use them, but we may already
+be working on something similar, and we cannot pay for or credit the ideas we
+receive.
 
 ## Accessibility barriers
 
@@ -262,6 +263,15 @@ resolved.
 - Requests about your personal data: email
   [privacy@severedsignal.com](mailto:privacy@severedsignal.com), as the [privacy
   policy](https://severedsignal.com/privacy#rights-title) describes.
+- Your likeness or your work: if you think one of our games portrays you, or
+  uses your work without permission, email
+  [support@severedsignal.com](mailto:support@severedsignal.com). Please say
+  which game and where in it.
+- Comments about you: if something another person has written under one of our
+  posts, on our Discord, or in a store's forum for one of our games harms your
+  reputation, email
+  [support@severedsignal.com](mailto:support@severedsignal.com) with a link to
+  it.
 - Press: email [press@severedsignal.com](mailto:press@severedsignal.com), or see
   the [press kit](https://severedsignal.com/press).
 - Conduct in our community spaces: message a moderator on Discord, or email
@@ -279,7 +289,7 @@ Severed Signal Studios Ab develops and publishes our games and runs
 - Address: on our [support page](https://severedsignal.com/support#contact-title)
 - Domicile: Finström, Åland, Finland
 - Business ID: 3668560-3, Finnish Trade Register
-- VAT: registered in Finland
+- VAT: registered in Finland under the same number
 - Email: [support@severedsignal.com](mailto:support@severedsignal.com)
 - Discord: [our server](https://discord.gg/nz9bkGb2Fv)
 
